@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  color: #1c1c19;
+  background-color: #fcf9f4;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  @apply bg-background text-on-surface font-body-md overflow-x-hidden;
+  min-height: max(884px, 100dvh);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom selection color */
+::selection {
+  background: #9f3f21;
+  color: white;
+}
+
+/* Design System Utilities */
+
+.stitched-border {
+  border: 2px dashed #8a726b;
+}
+
+.drop-border {
+  box-shadow: 4px 4px 0px 0px #735c00;
+}
+
+.mudcloth-pattern {
+  background-image: radial-gradient(#8a726b 0.5px, transparent 0.5px);
+  background-size: 16px 16px;
+}
+
+.torn-edge-bottom {
+  clip-path: polygon(0 0, 100% 0, 100% 92%, 95% 98%, 90% 94%, 85% 100%, 80% 93%, 75% 97%, 70% 91%, 65% 99%, 60% 92%, 55% 96%, 50% 90%, 45% 100%, 40% 93%, 35% 98%, 30% 92%, 25% 97%, 20% 91%, 15% 99%, 10% 92%, 5% 96%, 0% 90%);
+}
+
+.torn-edge-top {
+  clip-path: polygon(0 10%, 5% 4%, 10% 8%, 15% 1%, 20% 9%, 25% 3%, 30% 8%, 35% 2%, 40% 7%, 45% 0%, 50% 10%, 55% 4%, 60% 8%, 65% 1%, 70% 9%, 75% 3%, 80% 8%, 85% 2%, 90% 6%, 95% 4%, 100% 10%, 100% 100%, 0% 100%);
+}
+
+.torn-edge {
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 24' preserveAspectRatio='none'%3E%3Cpath d='M0 0c100 10 200 0 300 10s200-10 300 0 200 10 300 0 200-10 300 0v14H0z' fill='%23000'/%3E%3C/svg%3E");
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 24' preserveAspectRatio='none'%3E%3Cpath d='M0 0c100 10 200 0 300 10s200-10 300 0 200 10 300 0 200-10 300 0v14H0z' fill='%23000'/%3E%3C/svg%3E");
+}
+
+.rough-paper {
+  background-color: #fcf9f4;
+  background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCkAEQbdoC_D51fcatdy6StXZAgeWngug5pFIvfuuPGI6o7c_7W1tYVc6DOMd1irYwSjmLr5-qhXnWz7YJ_seQyB4zdHL9_5JasA8t9ppSI3OHSf2sbG7e8s1kHpzx9q7u2YHWF3zNHRj8JZRry_sKmIlR0rDKra1EauRT8OHpZpn_E4J-gkt1_GKwsUiDuBPu6OSoF9zhK4n9Tm1KDrGu2KfYoSg3-CIE2LcXyEAL2r4F4hBiUnYNAgUNLJO1cf_y-H_vZFE9Gu7I);
+}
+
+.organic-shape {
+  clip-path: polygon(7% 2%, 92% 5%, 98% 88%, 15% 95%, 2% 45%);
+}
+
+.scrapbook-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 40px;
+}
+
+.tab-hand-drawn {
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.tab-hand-drawn.active {
+  border-bottom: 3px solid #9f3f21;
+  transform: rotate(-1deg);
+}
+
+/* Typography Utility Classes */
+.font-editorial {
+  @apply font-headline-lg italic;
+}
+
+.font-tech {
+  @apply font-label-caps uppercase tracking-widest text-[10px];
+}
+
+.font-sub {
+  @apply font-subheading font-medium;
+}
+
+.java-button {
+  @apply bg-on-surface text-surface font-label-caps py-4 px-8 tracking-widest transition-all drop-border;
+}
+
+.java-button:hover {
+  @apply translate-x-1 translate-y-1;
+}
