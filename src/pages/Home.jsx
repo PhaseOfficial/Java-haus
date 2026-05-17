@@ -16,6 +16,7 @@ const Home = () => {
 
   const fadeInUp = {
     initial: { opacity: 0, y: 30 },
+    animate: { opacity: 1, y: 0 },
     whileInView: { opacity: 1, y: 0 },
     viewport: { once: true },
     transition: { duration: 0.8, ease: "easeOut" }
@@ -102,7 +103,7 @@ const Home = () => {
               </motion.div>
             </motion.div>
 
-            <div className="col-span-12 md:col-span-5 relative mt-20 md:mt-0 h-[600px] md:h-auto">
+            <div className="col-span-12 md:col-span-5 relative mt-20 md:mt-0 h-[600px] lg:h-[700px]">
               {/* Patchwork Image Layout */}
               <motion.div 
                 initial={{ opacity: 0, rotate: 10, scale: 0.9 }}
